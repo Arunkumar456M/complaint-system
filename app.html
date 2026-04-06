@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Kasukabe Dashboard</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<div class="navbar">
+  <h2>⚡ Kasukabe <span>PVT.</span></h2>
+  <p>Welcome, Arun</p>
+</div>
+
+<div class="cards">
+  <div class="card">Total<br><span id="total">0</span></div>
+  <div class="card yellow">Pending<br><span id="pending">0</span></div>
+  <div class="card blue">In Progress<br><span id="progress">0</span></div>
+  <div class="card green">Resolved<br><span id="resolved">0</span></div>
+</div>
+
+<button class="add-btn" onclick="openModal()">+ Submit New Complaint</button>
+
+<h2>My Complaints</h2>
+<div id="list" class="list"></div>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <h2>Submit Complaint</h2>
+
+    <input type="text" id="title" placeholder="Title">
+    <input type="text" id="category" placeholder="Department">
+    <textarea id="description" placeholder="Describe your issue..."></textarea>
+
+    <div class="actions">
+      <button onclick="closeModal()">Cancel</button>
+      <button class="submit" onclick="submitComplaint()">Submit</button>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

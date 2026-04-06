@@ -1,0 +1,79 @@
+body {
+  background: #000;
+  color: white;
+  font-family: Arial;
+  padding: 20px;
+}
+
+.navbar span {
+  color: #00ffae;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.card {
+  flex: 1;
+  padding: 20px;
+  border: 1px solid #00ffae;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.yellow { border-color: yellow; }
+.blue { border-color: cyan; }
+.green { border-color: #00ffae; }
+
+.add-btn {
+  padding: 10px 20px;
+  border: 1px solid #00ffae;
+  background: transparent;
+  color: #00ffae;
+  cursor: pointer;
+}
+
+.list div {
+  border: 1px solid #00ffae;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+/* MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8);
+}
+
+.modal-content {
+  background: #111;
+  padding: 20px;
+  width: 300px;
+  margin: 100px auto;
+  border: 1px solid #00ffae;
+}
+
+input, textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  background: black;
+  color: white;
+  border: 1px solid #00ffae;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+}
+
+.submit {
+  background: #00ffae;
+  color: black;
+}
